@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Agros Kapında'yı indir</title>
+<!-- A6 afiş QR kodu buraya gelir (agroskapinda.app/q/a6). Telefon türüne göre mağazaya yönlendirir;
+     bilgisayarda ana sayfanın indirme bölümüne gider. Afiş değişmeden hedef buradan değiştirilebilir. -->
+<script>
+  (function () {
+    var ios = "https://apps.apple.com/tr/app/agros-kapinda/id6813745228";
+    var android = "https://play.google.com/store/apps/details?id=app.agrosjet.yemek";
+    var ua = navigator.userAgent || "";
+    var iPadMasaustu = navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1;
+    if (/iPhone|iPad|iPod/i.test(ua) || iPadMasaustu) location.replace(ios);
+    else if (/Android/i.test(ua)) location.replace(android);
+    else location.replace("/?k=afis-a6#indir");
+  })();
+</script>
+<style>
+  body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; background: #FF431A; color: #fff; margin: 0;
+         min-height: 100vh; display: flex; align-items: center; justify-content: center; text-align: center; }
+  a { display: block; margin: 12px auto; padding: 14px 22px; background: #fff; color: #1A1A1A; border-radius: 12px;
+      font-weight: 700; text-decoration: none; max-width: 260px; }
+</style>
+</head>
+<body>
+  <main>
+    <h1>Agros Kapında</h1>
+    <p>Mağazaya yönlendiriliyorsun…</p>
+    <a href="https://apps.apple.com/tr/app/agros-kapinda/id6813745228">App Store'dan indir</a>
+    <a href="https://play.google.com/store/apps/details?id=app.agrosjet.yemek">Google Play'den indir</a>
+  </main>
+</body>
+</html>
