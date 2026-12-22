@@ -487,3 +487,13 @@ main { overflow-x: clip; }
   .ust-indir { font-size: 0; }
   .ust-indir::after { content: "İndir"; font-size: 14px; }
 }
+
+/* ───────── Çerez bildirimi ───────── */
+.cerez { position: fixed; left: 50%; bottom: calc(16px + env(safe-area-inset-bottom)); z-index: 80; width: min(560px, calc(100% - 24px)); display: flex; align-items: center; gap: 16px; padding: 14px 14px 14px 18px; background: #fff; color: var(--yazi); border: 1px solid var(--cizgi); border-radius: 14px; box-shadow: 0 10px 30px rgba(0,0,0,.12); font-size: 14px; line-height: 1.5; transform: translate(-50%, 20px); opacity: 0; transition: transform .25s, opacity .25s; }
+.cerez.acik { transform: translate(-50%, 0); opacity: 1; }
+.cerez p { margin: 0; flex: 1; color: var(--yazi-soluk); }
+.cerez a { color: var(--yazi); font-weight: 600; }
+.cerez .dugme { flex-shrink: 0; padding: 9px 16px; font-size: 14px; }
+@media (max-width: 480px) {
+  .cerez { flex-direction: column; align-items: stretch; text-align: center; gap: 10px; }
+}

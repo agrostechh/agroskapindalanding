@@ -158,3 +158,25 @@ if (form) {
     yeniSoru(); // soru tek kullanımlık: hatalı denemeden sonra yenisi
   });
 }
+
+/* ───────── Çerez bildirimi ─────────
+   Site yalnız zorunlu teknik depolama kullanır (izleme/reklam çerezi yok). Bildirim bir kez gösterilir;
+   "Kabul et" seçimi tarayıcıda saklanır. İleride analiz aracı eklenirse onaya bağlanmalı. */
+(() => {
+  const ANAHTAR = "agk_cerez_onay";
+  try { if (localStorage.getItem(ANAHTAR)) return; } catch { return; }
+  const kutu = document.createElement("div");
+  kutu.className = "cerez";
+  kutu.setAttribute("role", "dialog");
+  kutu.setAttribute("aria-label", "Çerez bildirimi");
+  kutu.innerHTML =
+    '<p>Sitemizde deneyiminizi iyileştirmek için çerezler kullanıyoruz. Ayrıntılar için <a href="/gizlilik">Gizlilik Sözleşmesi</a>.</p>' +
+    '<button type="button" class="dugme dugme-turuncu">Kabul et</button>';
+  kutu.querySelector("button").addEventListener("click", () => {
+    try { localStorage.setItem(ANAHTAR, new Date().toISOString()); } catch {}
+    kutu.classList.remove("acik");
+    setTimeout(() => kutu.remove(), 250);
+  });
+  document.body.appendChild(kutu);
+  requestAnimationFrame(() => kutu.classList.add("acik"));
+})();
