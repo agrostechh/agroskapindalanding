@@ -319,10 +319,12 @@ main { overflow-x: clip; }
 
 /* ───────── Alt bilgi ───────── */
 .alt { background: var(--koyu); color: #fff; padding: 48px 0 calc(44px + env(safe-area-inset-bottom)); font-size: 15px; }
-.alt-ic { display: grid; grid-template-columns: 1fr auto auto; gap: 32px 88px; align-items: start; }
-.alt-logo { justify-self: start; }
-.alt-logo img { width: 92px; }
-.alt-grup { display: grid; gap: 10px; }
+.alt-ic { display: grid; grid-template-columns: 1.4fr 1fr 1.25fr 1.15fr; gap: 32px 48px; align-items: start; }
+.alt-marka { display: grid; gap: 14px; justify-items: start; }
+.alt-marka p { color: rgba(255,255,255,.6); font-size: 14px; line-height: 1.6; max-width: 260px; }
+.alt-logo img { width: 92px; display: block; }
+.alt-grup { display: grid; gap: 10px; align-content: start; }
+.alt-grup span { color: rgba(255,255,255,.6); font-size: 14px; line-height: 1.55; }
 .alt-grup h2 { font-size: 14px; font-weight: 700; letter-spacing: 0; color: rgba(255,255,255,.55); margin-bottom: 2px; }
 .alt-grup a { text-decoration: none; color: rgba(255,255,255,.8); font-weight: 600; }
 .alt-grup a:hover { color: #fff; }
@@ -445,8 +447,10 @@ main { overflow-x: clip; }
 /* ───────── Alt bilgi: mobil ───────── */
 @media (max-width: 760px) {
   .alt-ic { grid-template-columns: 1fr 1fr; gap: 32px 20px; text-align: center; }
-  .alt-logo { grid-column: 1 / -1; justify-self: center; }
-  .alt-grup { align-content: start; }
+  .alt-marka { grid-column: 1 / -1; justify-items: center; }
+  .alt-marka p { margin: 0 auto; }
+  .alt-grup { justify-items: center; }
+  .alt-grup:last-child { grid-column: 1 / -1; }
   .alt-son { flex-direction: column; text-align: center; margin-top: 32px; }
 }
 
@@ -467,4 +471,9 @@ main { overflow-x: clip; }
 @media (max-width: 560px) {
   .metin { padding: 36px 0 72px; }
   .metin h2 { font-size: 20px; margin-top: 32px; }
+}
+
+/* Alt kısım: tablet genişliğinde 2x2 */
+@media (min-width: 761px) and (max-width: 1000px) {
+  .alt-ic { grid-template-columns: 1fr 1fr; gap: 36px 48px; }
 }
