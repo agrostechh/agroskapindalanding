@@ -98,6 +98,20 @@ if (form) {
   } else soruyuHazirla();
   form.addEventListener("focusin", soruyuHazirla);
 
+  // İl / ilçe listeden seçilir: il adı AgrosJet'teki şehir adıyla birebir eşleşsin (başvuru doğru ilin paneline düşer)
+  const ilSec = form.province, ilceSec = form.district;
+  const secenek = (deger, metin = deger) => { const o = document.createElement("option"); o.value = deger; o.textContent = metin; return o; };
+  let iller = null;
+  fetch("/iller.json").then((r) => (r.ok ? r.json() : Promise.reject())).then((v) => {
+    iller = v;
+    ilSec.append(...Object.keys(v).map((il) => secenek(il)));
+  }).catch(() => { ilSec.replaceChildren(secenek("", "Yüklenemedi, sayfayı yenile")); });
+  ilSec.addEventListener("change", () => {
+    const ilceler = (iller && iller[ilSec.value]) || [];
+    ilceSec.replaceChildren(secenek("", ilSec.value ? "Seç" : "Önce il seç"), ...ilceler.map((x) => secenek(x)));
+    ilceSec.disabled = !ilceler.length;
+  });
+
   form.addEventListener("input", (e) => e.target.classList.remove("hatali"));
 
   form.addEventListener("submit", async (e) => {

@@ -144,8 +144,8 @@
           </label>
           <label>Telefon<input name="phone" type="tel" required maxlength="20" inputmode="tel" autocomplete="tel" placeholder="05xx xxx xxxx"></label>
           <label class="genis">Yetkili adı soyadı<input name="contact_name" required maxlength="120" autocomplete="name"></label>
-          <label>İl<input name="province" required maxlength="60" autocomplete="address-level1"></label>
-          <label>İlçe<input name="district" required maxlength="60" autocomplete="address-level2"></label>
+          <label>İl<select name="province" required autocomplete="address-level1"><option value="">Seç</option></select></label>
+          <label>İlçe<select name="district" required disabled autocomplete="address-level2"><option value="">Önce il seç</option></select></label>
           <label class="genis">Adres<input name="address" required maxlength="500" autocomplete="street-address"></label>
           <label class="genis"><span>Not <small>(isteğe bağlı)</small></span><textarea name="note" rows="2" maxlength="1000" placeholder="Ör. aranmak için uygun saat"></textarea></label>
           <label class="genis guvenlik"><span>Güvenlik sorusu: <b data-soru>…</b></span><input name="captcha_answer" required inputmode="numeric" maxlength="3" autocomplete="off"></label>
