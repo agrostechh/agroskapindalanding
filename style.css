@@ -57,7 +57,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .vurgu { color: var(--turuncu); }
 .giris-alt { margin-top: 24px; max-width: 34em; font-size: 19px; color: var(--yazi-soluk); }
 
-.magazalar { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 34px; }
+.magazalar { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 34px; min-height: 52px; /* düğmeler JS ile gelir: yer ayır, sayfa kaymasın */ }
 .magazalar.ortala { justify-content: center; }
 .magaza {
   position: relative; display: inline-flex; align-items: center; gap: 11px;
@@ -235,7 +235,7 @@ main { overflow-x: clip; }
 .adimlar { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
 .adimlar li { background: #fff; border-radius: 20px; padding: 32px 28px 30px; }
 .adim-no { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 12px; background: var(--turuncu); color: #fff; font-weight: 800; font-size: 19px; margin-bottom: 22px; }
-.adimlar h4 { font-size: 21px; font-weight: 800; }
+.adimlar h3 { font-size: 21px; font-weight: 800; }
 .adimlar p { margin-top: 8px; color: var(--yazi-soluk); font-size: 16px; }
 
 /* ───────── Neden ───────── */
@@ -247,7 +247,7 @@ main { overflow-x: clip; }
 .neden-liste li { border: 1px solid var(--cizgi); border-radius: 20px; padding: 26px 24px; }
 .ikon { display: grid; place-items: center; width: 48px; height: 48px; border-radius: 14px; background: var(--turuncu-yumusak); color: var(--turuncu); margin-bottom: 18px; }
 .ikon svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
-.neden-liste h4 { font-size: 18px; font-weight: 800; }
+.neden-liste h3 { font-size: 18px; font-weight: 800; }
 .neden-liste p { margin-top: 6px; font-size: 15px; color: var(--yazi-soluk); }
 
 /* ───────── İşletmeler ───────── */
@@ -271,7 +271,7 @@ main { overflow-x: clip; }
   position: relative; z-index: 1; background: #fff; color: var(--yazi); border-radius: 22px;
   padding: 28px; box-shadow: 0 24px 60px rgba(120, 20, 0, .25);
 }
-.basvuru h3, .basvuru-tamam h3 { font-size: 22px; font-weight: 800; }
+.basvuru h2, .basvuru-tamam h2 { font-size: 22px; font-weight: 800; }
 .basvuru .alanlar { margin-top: 18px; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
 .basvuru label { display: grid; gap: 6px; font-size: 13px; font-weight: 700; color: #333; min-width: 0; }
 .basvuru label small { font-weight: 500; color: var(--yazi-soluk); }

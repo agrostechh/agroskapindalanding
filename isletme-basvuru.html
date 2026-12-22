@@ -3,18 +3,25 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>İşletme başvurusu — Agros Kapında</title>
-  <meta name="description" content="İşletmeni Agros Kapında'ya taşı: restoran, kafe, market, manav, kuruyemişçi, çiçekçi… Formu doldur, ekibimiz seni arasın.">
+  <title>İşletme Başvurusu: Komisyonsuz Sipariş Al — Agros Kapında</title>
+  <meta name="description" content="Restoran, kafe, market, manav ya da çiçekçi: işletmeni Agros Kapında'ya komisyonsuz taşı. Formu doldur, ekibimiz seni arasın, menünü biz hazırlayalım.">
   <meta name="theme-color" content="#FF431A">
   <link rel="canonical" href="https://agroskapinda.app/isletme-basvuru">
 
   <meta property="og:type" content="website">
+  <meta property="og:locale" content="tr_TR">
   <meta property="og:site_name" content="Agros Kapında">
-  <meta property="og:title" content="İşletmeni Agros Kapında'ya taşı">
-  <meta property="og:description" content="Yeni müşterilere ulaş, teslimatı kuryelerimize bırak. Menünü biz hazırlıyoruz.">
+  <meta property="og:title" content="İşletme Başvurusu: Komisyonsuz Sipariş Al — Agros Kapında">
+  <meta property="og:description" content="Restoran, kafe, market, manav ya da çiçekçi: işletmeni Agros Kapında'ya komisyonsuz taşı. Formu doldur, ekibimiz seni arasın, menünü biz hazırlayalım.">
   <meta property="og:url" content="https://agroskapinda.app/isletme-basvuru">
   <meta property="og:image" content="https://agroskapinda.app/img/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Agros Kapında logosu">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="İşletme Başvurusu: Komisyonsuz Sipariş Al — Agros Kapında">
+  <meta name="twitter:description" content="Restoran, kafe, market, manav ya da çiçekçi: işletmeni Agros Kapında'ya komisyonsuz taşı. Formu doldur, ekibimiz seni arasın, menünü biz hazırlayalım.">
+  <meta name="twitter:image" content="https://agroskapinda.app/img/og.png">
 
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png">
@@ -25,6 +32,63 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/style.css">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://agroskapinda.app/isletme-basvuru#sayfa",
+      "url": "https://agroskapinda.app/isletme-basvuru",
+      "name": "İşletme Başvurusu: Komisyonsuz Sipariş Al — Agros Kapında",
+      "description": "Restoran, kafe, market, manav ya da çiçekçi: işletmeni Agros Kapında'ya komisyonsuz taşı. Formu doldur, ekibimiz seni arasın, menünü biz hazırlayalım.",
+      "inLanguage": "tr-TR",
+      "isPartOf": {
+        "@id": "https://agroskapinda.app/#site"
+      },
+      "breadcrumb": {
+        "@id": "https://agroskapinda.app/isletme-basvuru#kirinti"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://agroskapinda.app/isletme-basvuru#kirinti",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Ana sayfa",
+          "item": "https://agroskapinda.app/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "İşletme Başvurusu",
+          "item": "https://agroskapinda.app/isletme-basvuru"
+        }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://agroskapinda.app/#site",
+      "url": "https://agroskapinda.app/",
+      "name": "Agros Kapında",
+      "alternateName": "AgrosKapında",
+      "inLanguage": "tr-TR",
+      "publisher": {
+        "@id": "https://agroskapinda.app/#kurulus"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://agroskapinda.app/#kurulus",
+      "name": "Agros Kapında",
+      "url": "https://agroskapinda.app/"
+    }
+  ]
+}
+  </script>
 </head>
 <body>
 
@@ -68,7 +132,7 @@
       </div>
 
       <form class="basvuru" id="basvuru" novalidate>
-        <h3>Başvuru formu</h3>
+        <h2>Başvuru formu</h2>
         <div class="alanlar">
           <label class="genis">İşletme adı<input name="restaurant_name" required maxlength="120" autocomplete="organization"></label>
           <label>İşletme türü
@@ -93,7 +157,7 @@
       </form>
       <div class="basvuru-tamam" id="basvuru-tamam" hidden>
         <span class="tamam-ikon" aria-hidden="true">✓</span>
-        <h3>Başvurun alındı!</h3>
+        <h2>Başvurun alındı!</h2>
         <p>Ekibimiz en kısa sürede seni arayacak.</p>
       </div>
     </div>
