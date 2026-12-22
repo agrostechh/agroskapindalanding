@@ -4,3 +4,26 @@
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
   X-Frame-Options: DENY
+# Aynı başlık birden çok kurala uyarsa değerler birleşir: Cache-Control'ü /* altına yazma (/img/* ile çakışır).
+/
+  Cache-Control: public, max-age=0, must-revalidate
+/destek
+  Cache-Control: public, max-age=0, must-revalidate
+/isletme-basvuru
+  Cache-Control: public, max-age=0, must-revalidate
+/hakkimizda
+  Cache-Control: public, max-age=0, must-revalidate
+/gizlilik
+  Cache-Control: public, max-age=0, must-revalidate
+/mesafeli-satis
+  Cache-Control: public, max-age=0, must-revalidate
+/teslimat-iade
+  Cache-Control: public, max-age=0, must-revalidate
+/sitemap.xml
+  Content-Type: application/xml; charset=utf-8
+  Cache-Control: public, max-age=3600
+/robots.txt
+  Content-Type: text/plain; charset=utf-8
+  Cache-Control: public, max-age=3600
+/q/*
+  X-Robots-Tag: noindex
