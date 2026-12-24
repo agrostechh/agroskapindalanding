@@ -334,6 +334,11 @@ main { overflow-x: clip; }
 .alt-son { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 20px 32px; margin-top: 40px; padding-top: 28px; border-top: 1px solid rgba(255,255,255,.12); }
 .alt-odeme { width: 371px; max-width: 100%; height: auto; }
 .alt a { color: #fff; }
+.alt-etbis { display: inline-flex; align-items: center; gap: 12px; background: #fff; border-radius: 12px; padding: 8px 14px 8px 12px; text-decoration: none; transition: transform .2s, box-shadow .2s; }
+.alt-etbis:hover { transform: translateY(-1px); box-shadow: 0 8px 22px rgba(0,0,0,.25); }
+.alt-etbis img { width: 87px; height: auto; display: block; }
+.alt-etbis span { display: grid; gap: 1px; padding-left: 12px; border-left: 1px solid #e5e5e5; color: #555; font-size: 12px; line-height: 1.3; }
+.alt-etbis b { color: #111; font-size: 13px; font-weight: 700; }
 .alt-telif { color: rgba(255,255,255,.55); font-size: 14px; }
 
 /* ───────── Beliren ───────── */
