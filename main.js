@@ -184,7 +184,7 @@ if (form) {
   kutu.setAttribute("role", "dialog");
   kutu.setAttribute("aria-label", "Çerez bildirimi");
   kutu.innerHTML =
-    '<p>Sitemizde deneyiminizi iyileştirmek için çerezler kullanıyoruz. Ayrıntılar için <a href="/gizlilik">Gizlilik Sözleşmesi</a>.</p>' +
+    '<p>Sitemiz yalnızca çalışması için gerekli teknik çerezleri kullanır; izleme veya reklam çerezi kullanılmaz. Ayrıntılar için <a href="/gizlilik">Gizlilik Sözleşmesi</a>.</p>' +
     '<button type="button" class="dugme dugme-turuncu">Kabul et</button>';
   kutu.querySelector("button").addEventListener("click", () => {
     try { localStorage.setItem(ANAHTAR, new Date().toISOString()); } catch {}
